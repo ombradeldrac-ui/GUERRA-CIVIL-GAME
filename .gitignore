@@ -1,0 +1,14 @@
+# Fitxers del sistema
+.DS_Store
+Thumbs.db
+
+# Editors i entorns locals
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Logs i temporals
+*.log
+*.tmp
